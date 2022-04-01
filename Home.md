@@ -2,7 +2,8 @@
 ## Objectives
 We developed and implemented dedicated software components for Semantic Engine System as SEED, that is in charge to manage the semantic metadata, descriptions, queries, discoveries, retrieve, create and map descriptions and manipulate registries, federated queries and components interactions and interfaces. To make easier the interface and use of functionalities we present the external operations via APIs that are more agnostic and easy to use also for non-semantic experts.
 
-![scematic engine](http://open-source.i3-market.eu/wp-content/uploads/2021/10/semantic1.jpg)
+![semantic engine](http://open-source.i3-market.eu/wp-content/uploads/2021/10/semantic1.jpg)
+
 Figure 1 – High Level Backplane Blocks Diagram
 
 ## Building Blocks
