@@ -18,13 +18,13 @@ For the Semantic subsystems in charge of dealing with “Semantic Data Managemen
 
 * **Vocabulary Management**: This environment keeps and manages all of the vocabularies, defined as i3-Market Semantic model, used in different operations of the semantic engine.
 * **Offering Registration**: This component is basically REST APIs exposed as endpoints. Semantic engine exposes different endpoints for offering registration. Examples are:
-    > register data provider,
-> register data offering of a data provider,
-> update data offerings,
-> deleting a data offering
-> query existing offerings, etc.
+    * register data provider,
+    * register data offering of a data provider,
+    * update data offerings,
+    * deleting a data offering
+    * query existing offerings, etc.
 * **Offering Discovery**: This component is basically REST APIs exposed as endpoints. Semantic engine exposes different endpoints for offering discoveries and retrieve. Examples are:
-> Retrieve list of Data Offerings,
-> discover data offerings by Providers,
-> discover data offerings by parameters,
-> search for particular metadata, etc.
+    * Retrieve list of Data Offerings,
+    * discover data offerings by Providers,
+    * discover data offerings by parameters,
+    * search for particular metadata, etc.
