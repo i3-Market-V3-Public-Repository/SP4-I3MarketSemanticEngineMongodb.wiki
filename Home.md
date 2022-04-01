@@ -7,6 +7,7 @@ Figure 1 – High Level Backplane Blocks Diagram
 
 ## Building Blocks
 ![building blocks](http://open-source.i3-market.eu/wp-content/uploads/2021/10/semantic2.jpg)
+
 Figure 2 – High level Operations of the Semantic engine system
 
 For the Semantic subsystems in charge of dealing with “Semantic Data Management” we can highlight parts like:
